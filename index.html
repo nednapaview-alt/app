@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+  <title>ทัศนศิลป์ By ครูวิว</title>
+  <meta name="theme-color" content="#0f172a">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="ทัศนศิลป์ ครูวิว">
+  <link rel="manifest" href="./manifest.json?v=202612020902">
+  <link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png?v=202612020902">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png?v=202612020902">
+  <link rel="shortcut icon" href="./apple-touch-icon.png?v=202612020902">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=202612020902">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=202612020902">
+  <link rel="apple-touch-icon" sizes="152x152" href="./apple-touch-icon.png?v=202612020902">
+  <link rel="apple-touch-icon" sizes="120x120" href="./apple-touch-icon.png?v=202612020902">
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #0f172a; }
+    #appFrame { position: fixed; inset: 0; width: 100%; height: 100dvh; border: 0; display: block; background: #f8fafc; }
+  </style>
+</head>
+<body>
+  <iframe id="appFrame" src="https://script.google.com/macros/s/AKfycbyk6aMaXz3TEwe_-vHnsDJ6uuP2J4Gu4VqjAW5iAz2_CqnrCYHB-ncQDhL-Pm45dYl0NA/exec" allow="camera; microphone; fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
+  <script>
+    (function() {
+      var qs = window.location.search || "";
+      if (qs) {
+        var f = document.getElementById("appFrame");
+        f.src = "https://script.google.com/macros/s/AKfycbyk6aMaXz3TEwe_-vHnsDJ6uuP2J4Gu4VqjAW5iAz2_CqnrCYHB-ncQDhL-Pm45dYl0NA/exec" + qs;
+      }
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", function() {
+          navigator.serviceWorker.register("./sw.js?v=202612020902").catch(function() {});
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
